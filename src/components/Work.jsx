@@ -33,20 +33,6 @@ export default function Work() {
         ))}
       </div>
       <div className="grid" ref={grid}>
-<<<<<<< HEAD
-        {list.map((p) => {
-          const Card = p.link && p.link !== '#' ? 'a' : 'div'
-          const linkProps = Card === 'a' ? { href: p.link, target: '_blank', rel: 'noopener noreferrer' } : {}
-          return (
-          <Card key={p.id} {...linkProps} className="card" onMouseMove={tilt} onMouseLeave={reset}>
-            <div className="thumb" style={p.img ? { backgroundImage: `url(${p.img})` } : { background: `linear-gradient(135deg, ${hues[p.cat][0]}, ${hues[p.cat][1]})` }}>
-              {p.cat === 'video' && <span className="play" />}
-              {p.illustrative && <span className="image-note">Reference image</span>}
-            </div>
-            <div className="meta"><h3>{p.title}</h3><p>{p.desc}</p></div>
-          </Card>
-        )})}
-=======
         {list.map((p) => (
           <a key={p.id} href={p.link} target="_blank" rel="noreferrer" className="card" onMouseMove={tilt} onMouseLeave={reset}>
             <div className="thumb" style={p.img ? { backgroundImage: `url(${p.img})` } : { background: `linear-gradient(135deg, ${hues[p.cat][0]}, ${hues[p.cat][1]})` }}>
@@ -55,7 +41,6 @@ export default function Work() {
             <div className="meta"><h3>{p.title}</h3><p>{p.desc}</p></div>
           </a>
         ))}
->>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
       </div>
     </section>
   )
