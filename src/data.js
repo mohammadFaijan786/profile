@@ -12,7 +12,11 @@ export const profile = {
     'Main ek freelancer hoon jo web development, video editing, graphic design aur digital marketing ek jagah deta hai. Client ko 4 alag log dhundne nahi padte.',
     'Mera kaam simple hai: aapka brand sundar dikhe aur aapko enquiry mile. Har project deadline pe, clear communication ke saath.'
   ],
+<<<<<<< HEAD
   photo: '/images/logo.jpeg',           // apni photo public/images/me.jpg me rakho
+=======
+  photo: '/images/me.jpg',           // apni photo public/images/me.jpg me rakho
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
   socials: [
     { label: 'Instagram', url: '#' }, { label: 'LinkedIn', url: '#' },
     { label: 'YouTube', url: '#' }, { label: 'Behance', url: '#' }, { label: 'GitHub', url: '#' }
@@ -42,8 +46,12 @@ export const projects = [
     cat: 'web',
     title: 'Multination India',
     desc: 'Business website and e-commerce platform for ORGO cleaning products.',
+<<<<<<< HEAD
     img: '/images/multination.png',
     illustrative: true,
+=======
+    img: '',
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
     link: 'https://multinationindia.in'
   },
   {
@@ -51,8 +59,12 @@ export const projects = [
     cat: 'web',
     title: 'Dubai Mall Presentation',
     desc: 'Modern Dubai Mall presentation website with an interactive design.',
+<<<<<<< HEAD
     img: '/images/dubai-mall.jpg',
     illustrative: true,
+=======
+    img: '',
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
     link: 'https://dubai-mall-presentation.vercel.app/'
   },
   {
@@ -60,6 +72,7 @@ export const projects = [
     cat: 'web',
     title: 'E-Commerce Website',
     desc: 'Modern online shopping website with product-focused design.',
+<<<<<<< HEAD
     img: '/images/ecommerce.png',
     illustrative: true,
     link: 'https://e-commerce-oqfo.vercel.app/'
@@ -74,14 +87,24 @@ export const projects = [
     link: 'https://gkrmarbleandhandicraft.vercel.app/'
   },
 
+=======
+    img: '',
+    link: 'https://e-commerce-oqfo.vercel.app/'
+  },
+
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
   // Video Editing
   {
     id: 4,
     cat: 'video',
     title: 'Instagram Reel Project 01',
     desc: 'Instagram short-form video editing project.',
+<<<<<<< HEAD
     img: '/images/reel-editing.png',
     illustrative: true,
+=======
+    img: '',
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
     link: 'https://www.instagram.com/reel/Df6QNZUSNVr/?fqnt=MXQ2bzB1dmxibWFvaw=='
   },
   {
@@ -89,8 +112,12 @@ export const projects = [
     cat: 'video',
     title: 'Instagram Reel Project 02',
     desc: 'Creative Instagram reel editing and presentation.',
+<<<<<<< HEAD
     img: '/images/reel-mobile.png',
     illustrative: true,
+=======
+    img: '',
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
     link: 'https://www.instagram.com/reel/De9Mx0SAb_t/?knvt=MjAwM3cycGxxa2o0'
   },
   {
@@ -98,8 +125,12 @@ export const projects = [
     cat: 'video',
     title: 'Instagram Reel Project 03',
     desc: 'Short-form social media video editing project.',
+<<<<<<< HEAD
     img: '/images/reel-production.png',
     illustrative: true,
+=======
+    img: '',
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
     link: 'https://www.instagram.com/reel/Dd1nB1Vz9CM/?hvrq=MXVtbmp6Z3IwYWV5Mw=='
   },
   {
@@ -107,8 +138,12 @@ export const projects = [
     cat: 'marketing',
     title: 'Meta Ads Campaign',
     desc: 'Facebook and Instagram advertising campaign management and lead generation.',
+<<<<<<< HEAD
     img: '/images/digital-marketing.png',
     illustrative: true,
+=======
+    img: '',
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
     link: 'https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=749312467658850&selected_campaign_ids=120257483330210583'
   },
   {
@@ -116,8 +151,12 @@ export const projects = [
     cat: 'web',
     title: 'Random Photos App',
     desc: 'Photo application project.',
+<<<<<<< HEAD
     img: '/images/photo-app.png',
     illustrative: true,
+=======
+    img: '',
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
     link: '#'
   }
 

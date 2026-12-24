@@ -90,7 +90,10 @@ h1{font-size:clamp(2.8rem,7.4vw,6.2rem);font-weight:800;letter-spacing:-.035em}
 @keyframes slide{to{transform:translateX(-50%)}}
 @media(max-width:1100px){.proofs{display:none}}
 @media(max-width:900px){.hero3d{opacity:.45}}
+<<<<<<< HEAD
 
 /* Project images are bundled locally; references are clearly identified. */
 .thumb{position:relative;overflow:hidden}
 .image-note{position:absolute;bottom:9px;right:9px;padding:4px 8px;border-radius:6px;background:rgba(0,0,0,.75);color:#fff;font-size:10px;line-height:1.4;letter-spacing:.01em}
+=======
+>>>>>>> cf4fd724edfe2d6b6208ef3831afed81668c37fa
